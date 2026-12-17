@@ -1,5 +1,5 @@
 ---
-name: long-horizon-research
+name: relay-6-research
 description: >-
   Universal multi-agent long-horizon autonomous research & innovation framework that nests
   any scientific or engineering topic into a deterministic ledger, supports ChatGPT/Codex
@@ -11,7 +11,7 @@ description: >-
   guardrails.
 ---
 
-# Long-Horizon Multi-Agent Research Engine (`long-horizon-research`)
+# RELAY-6: Long-Horizon Multi-Agent Research Engine (`relay-6-research`)
 
 A domain-agnostic research orchestration skill that turns any multi-agent LLM host (**Antigravity**, **Codex**, **ChatGPT Bot**, or **Claude Code**) into a disciplined, resumable, self-replenishing research system for **any topic**.
 
@@ -40,7 +40,7 @@ python scripts/scaffold_project.py \
   --out "./my_topic_research" \
   --zip
 ```
-*(Run from this skill's directory, e.g. `~/.agents/skills/long-horizon-research/`.)*
+*(Run from this skill's directory, e.g. `~/.agents/skills/relay-6-research/`.)*
 
 > Customize `lanes/*.csv`, `reserve.json`, and `project.json` in the generated directory before `init` if the topic needs domain-specific lanes, benchmarks, or model-tier allowlists.
 

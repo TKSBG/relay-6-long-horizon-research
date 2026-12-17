@@ -1,12 +1,13 @@
-# 通用长程多智能体自主研究 Skill（`long-horizon-research`）
+# RELAY-6：接力-6 多智能体长程研究架构（`relay-6-research-skill`）
 
 <p align="center">
+  <b>Resilient Evidence-Ledger Architecture for Long-Horizon Yield (6-Agent)</b><br/>
   <a href="./README.md">English</a> | <b>简体中文</b>
 </p>
 
-> **告别单次对话超时失忆——让任何 AI Bot 都能跨会话无限接力、24 小时+ 持续深挖科研与工程难题。**
+> **告别单次对话超时失忆——让 GPT Bot 调用 GPT-6.3 Astra / GPT-6.2 Astra，驱动 6 个智能体（1 主控 + 5 并发子实例）来回协作、反证与接力，实现 24 小时+ 乃至无限长程的复杂课题自主研究。**
 >
-> 一套**可嵌套任意课题的通用多智能体长程研究 Skill**，已适配 **ChatGPT Bot / Codex / Antigravity / Claude Code**。底层采用纯 Python 标准库确定性状态机账本，内置 SHA-256 证据库、第一性原理 + 离线 TRIZ 失败自动分叉、新血独立盲审与跨会话断点续传。
+> **RELAY-6（接力-6）**是一套**可嵌套任意课题的通用多智能体长程研究 Skill**，专为 **GPT Bot（6.3 / 6.2 Astra）**、**Codex**、**Antigravity** 与 **Claude Code** 打造。底层采用纯 Python 标准库确定性状态机账本，内置 SHA-256 证据库、第一性原理 + 离线 TRIZ 失败自动双分叉、新血独立盲审与跨会话断点续传。
 
 ---
 
@@ -17,13 +18,13 @@
 2. **幻觉与保守的两极陷阱**：自由头脑风暴容易编出违背物理的方案；进入严格审稿模式又会把所有高原创但有瑕疵的新构想一刀切毙掉，最后退回 25 年前的保守老方案。
 3. **回音室自嗨**：同一个模型上下文既当运动员又当裁判，缺少真正的独立反证与盲审。
 
-**`long-horizon-research` 的破局思路非常干净：把长程记忆、任务调度、防造假门禁、失败分叉和跨会话接力全部从脆弱的对话上下文里剥离出来，交给一个零依赖的确定性本地状态机（`scripts/research_ledger.py`）。**
+**RELAY-6 的破局思路非常干净：把长程记忆、任务调度、防造假门禁、失败分叉和跨会话接力全部从脆弱的对话上下文里剥离出来，交给一个零依赖的确定性本地状态机（`scripts/research_ledger.py`）。**
 
 AI Bot 变成可随时替换、并发补位的“无状态算力工人”——你可以**一棒接一棒无限调用 Bot 持续推进 24 小时甚至更久**，而且不丢任何推导、代码、版本血缘和负结果。
 
 ---
 
-## 核心架构与运转闭环
+## RELAY-6 核心架构与运转闭环
 
 ```mermaid
 flowchart TD
@@ -73,10 +74,10 @@ flowchart TD
 
 ### 1. 安装为本地 Agent Skill（Antigravity / Codex / Claude Code）
 ```bash
-git clone https://github.com/TKSBG/long-horizon-research-skill.git ~/.agents/skills/long-horizon-research
+git clone https://github.com/TKSBG/relay-6-research-skill.git ~/.agents/skills/relay-6-research
 ```
 装好后直接对你的 Agent 说：
-> “用 `long-horizon-research` 技能，按 `lean` 模式给我起一个【你的课题名称】的多智能体长程研究。”
+> “用 `relay-6-research` 技能，按 `lean` 模式给我起一个【你的课题名称】的多智能体长程研究。”
 
 ### 2. 一行命令给任意课题打包（适配 ChatGPT Bot / Codex）
 仅需 **Python 3.9+**（纯标准库，无需安装任何第三方依赖）：
@@ -103,7 +104,7 @@ python scripts/scaffold_project.py \
 ## 目录结构
 
 ```text
-long-horizon-research-skill/
+relay-6-research-skill/
 ├── SKILL.md                           # Agent Skill 主入口（YAML 元数据 + 操作流程）
 ├── README.md                          # 英文文档
 ├── README_CN.md                       # 简体中文文档（本文件）

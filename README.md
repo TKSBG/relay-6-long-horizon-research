@@ -1,12 +1,13 @@
-# Long-Horizon Research Skill (`long-horizon-research`)
+# RELAY-6 (`relay-6-research-skill`)
 
 <p align="center">
+  <b>Resilient Evidence-Ledger Architecture for Long-Horizon Yield (6-Agent)</b><br/>
   <b>English</b> | <a href="./README_CN.md">简体中文</a>
 </p>
 
 > **Stop losing research state every time a chat session times out.**
 >
-> Turn any AI Bot (**ChatGPT**, **Codex**, **Antigravity**, or **Claude Code**) into an **infinitely resumable, multi-agent long-horizon research engine** — powered by a zero-dependency Python deterministic ledger, SHA-256 proof store, First-Principles + TRIZ failure-forking, and blind independent audits.
+> **RELAY-6** is a universal, domain-agnostic long-horizon research skill built for **GPT Bot (invoking GPT-6.3 Astra / GPT-6.2 Astra)** as well as **Codex**, **Antigravity**, and **Claude Code**. It orchestrates **6 concurrent agents (1 main orchestrator + 5 parallel workers)** to iteratively model, compute, falsify, fork via TRIZ, and blind-audit each other across **24-hour+ (or infinitely resumable)** complex research projects — backed by a zero-dependency Python deterministic ledger and SHA-256 proof store.
 
 ---
 
@@ -17,13 +18,13 @@ Most AI research workflows break down after 20 minutes:
 2. **Hallucination vs. conservatism trap**: Free-form brainstorming invents physically impossible ideas; harsh critic loops kill every bold concept until only conservative legacy baselines remain.
 3. **Echo-chamber self-review**: The same model context grades its own homework without independent falsification.
 
-**`long-horizon-research` solves this by moving long-horizon memory, scheduling, anti-cheat accounting, and adversarial governance OUT of fragile chat context into a deterministic local state machine (`scripts/research_ledger.py`, Python 3.9+ stdlib only).**
+**RELAY-6 solves this by moving long-horizon memory, scheduling, anti-cheat accounting, and adversarial governance OUT of fragile chat context into a deterministic local state machine (`scripts/research_ledger.py`, Python 3.9+ stdlib only).**
 
 AI bots become stateless, replaceable worker slots — letting you **continuously chain bots across sessions for 24h+ (or indefinitely)** on *any* scientific or engineering topic without losing a single proof, design version, or negative result.
 
 ---
 
-## Core Architecture
+## RELAY-6 Core Architecture
 
 ```mermaid
 flowchart TD
@@ -73,10 +74,10 @@ Control token and quota usage via `--preset` (customizable anytime in `project.j
 
 ### 1. Install as an Agent Skill (Antigravity / Codex / Claude Code)
 ```bash
-git clone https://github.com/TKSBG/long-horizon-research-skill.git ~/.agents/skills/long-horizon-research
+git clone https://github.com/TKSBG/relay-6-research-skill.git ~/.agents/skills/relay-6-research
 ```
 Then simply tell your agent:
-> *"Use the `long-horizon-research` skill to launch a `lean` multi-agent research workspace on `<your topic>`."*
+> *"Use the `relay-6-research` skill to launch a `lean` multi-agent research workspace on `<your topic>`."*
 
 ### 2. Scaffold Any Topic (or Export a ChatGPT / Codex Bot Starter ZIP)
 Requires **Python 3.9+** (standard library only, zero `pip install`):
@@ -103,7 +104,7 @@ This creates a self-contained workspace and `MY_TOPIC_lean_starter.zip` containi
 ## Repository Structure
 
 ```text
-long-horizon-research-skill/
+relay-6-research-skill/
 ├── SKILL.md                           # Agent Skill entrypoint (YAML frontmatter + runbook)
 ├── README.md                          # English documentation
 ├── README_CN.md                       # Chinese documentation (简体中文)
