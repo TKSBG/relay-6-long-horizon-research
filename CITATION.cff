@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the version of RELAY-6 you used."
+type: software
+title: "RELAY-6"
+authors:
+  - family-names: "TKSBG"
+    website: "https://github.com/TKSBG"
+repository-code: "https://github.com/TKSBG/relay-6-long-horizon-research"
+url: "https://github.com/TKSBG/relay-6-long-horizon-research"
+license: MIT
+version: "0.1.0"
+date-released: 2026-12-28

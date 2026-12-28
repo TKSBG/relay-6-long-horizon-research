@@ -1,9 +1,11 @@
-# RELAY-6 (`relay-6-research-skill`)
+# RELAY-6 (`relay-6-research`)
 
 <p align="center">
   <b>Resilient Evidence-Ledger Architecture for Long-Horizon Yield (6-Agent)</b><br/>
   <b>English</b> | <a href="./README_CN.md">简体中文</a>
 </p>
+
+Designed and maintained by [TKSBG](https://github.com/TKSBG) · [Project and credits](AUTHORS.md) · [Cite](CITATION.cff) · [MIT](LICENSE)
 
 > **Stop losing research state every time a chat session times out.**
 >
@@ -74,7 +76,7 @@ Control token and quota usage via `--preset` (customizable anytime in `project.j
 
 ### 1. Install as an Agent Skill (Antigravity / Codex / Claude Code)
 ```bash
-git clone https://github.com/TKSBG/relay-6-research-skill.git ~/.agents/skills/relay-6-research
+git clone https://github.com/TKSBG/relay-6-long-horizon-research.git ~/.agents/skills/relay-6-research
 ```
 Then simply tell your agent:
 > *"Use the `relay-6-research` skill to launch a `lean` multi-agent research workspace on `<your topic>`."*
@@ -104,7 +106,7 @@ This creates a self-contained workspace and `MY_TOPIC_lean_starter.zip` containi
 ## Repository Structure
 
 ```text
-relay-6-research-skill/
+relay-6-research/
 ├── SKILL.md                           # Agent Skill entrypoint (YAML frontmatter + runbook)
 ├── README.md                          # English documentation
 ├── README_CN.md                       # Chinese documentation (简体中文)

@@ -13,6 +13,8 @@ description: >-
 
 # RELAY-6: Long-Horizon Multi-Agent Research Engine (`relay-6-research`)
 
+Designed and maintained by [TKSBG](https://github.com/TKSBG) · [RELAY-6](https://github.com/TKSBG/relay-6-long-horizon-research) · [MIT](LICENSE) · [Credits](AUTHORS.md)
+
 A domain-agnostic research orchestration skill that turns any multi-agent LLM host (**Antigravity**, **Codex**, **ChatGPT Bot**, or **Claude Code**) into a disciplined, resumable, self-replenishing research system for **any topic**.
 
 Core principle: **Never rely on fragile chat context for long-horizon state.** Offload task scheduling, cryptographic proof tracking, non-overlapping time accounting, failure-forking, independent blind audits, and cross-session checkpoints to the deterministic Python stdlib state machine [`scripts/research_ledger.py`](./scripts/research_ledger.py).

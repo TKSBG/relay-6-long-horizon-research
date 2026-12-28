@@ -1,9 +1,11 @@
-# RELAY-6：接力-6 多智能体长程研究架构（`relay-6-research-skill`）
+# RELAY-6：接力-6 多智能体长程研究架构（`relay-6-research`）
 
 <p align="center">
   <b>Resilient Evidence-Ledger Architecture for Long-Horizon Yield (6-Agent)</b><br/>
   <a href="./README.md">English</a> | <b>简体中文</b>
 </p>
+
+由 [TKSBG](https://github.com/TKSBG) 设计与维护 · [项目与致谢](AUTHORS.md) · [引用](CITATION.cff) · [MIT](LICENSE)
 
 > **告别单次对话超时失忆——让 GPT Bot 调用 GPT-6.3 Astra / GPT-6.2 Astra，驱动 6 个智能体（1 主控 + 5 并发子实例）来回协作、反证与接力，实现 24 小时+ 乃至无限长程的复杂课题自主研究。**
 >
@@ -74,7 +76,7 @@ flowchart TD
 
 ### 1. 安装为本地 Agent Skill（Antigravity / Codex / Claude Code）
 ```bash
-git clone https://github.com/TKSBG/relay-6-research-skill.git ~/.agents/skills/relay-6-research
+git clone https://github.com/TKSBG/relay-6-long-horizon-research.git ~/.agents/skills/relay-6-research
 ```
 装好后直接对你的 Agent 说：
 > “用 `relay-6-research` 技能，按 `lean` 模式给我起一个【你的课题名称】的多智能体长程研究。”
@@ -104,7 +106,7 @@ python scripts/scaffold_project.py \
 ## 目录结构
 
 ```text
-relay-6-research-skill/
+relay-6-research/
 ├── SKILL.md                           # Agent Skill 主入口（YAML 元数据 + 操作流程）
 ├── README.md                          # 英文文档
 ├── README_CN.md                       # 简体中文文档（本文件）
